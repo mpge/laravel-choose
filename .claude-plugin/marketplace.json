@@ -1,0 +1,11 @@
+{
+  "name": "laravel-choose",
+  "owner": { "name": "mpge" },
+  "plugins": [
+    {
+      "name": "laravel-choose",
+      "source": "./",
+      "description": "Pick Laravel PHP, Laravel Go or Laravel Rust for a project, with the reasoning shown."
+    }
+  ]
+}

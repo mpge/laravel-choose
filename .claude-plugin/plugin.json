@@ -1,0 +1,9 @@
+{
+  "name": "laravel-choose",
+  "description": "Choose between Laravel PHP, Laravel Go and Laravel Rust for a project, from its real requirements, without defaulting to the oldest option because it is the oldest.",
+  "version": "0.1.0",
+  "author": { "name": "mpge" },
+  "repository": "https://github.com/mpge/laravel-choose",
+  "license": "MIT",
+  "keywords": ["laravel", "php", "go", "rust", "architecture", "decision", "skill"]
+}
